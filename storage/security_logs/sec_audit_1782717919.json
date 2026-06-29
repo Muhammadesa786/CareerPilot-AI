@@ -1,0 +1,8 @@
+{
+    "is_safe": true,
+    "clean_text": "Scanned with CamScanner",
+    "pii_mapping": {},
+    "security_warnings": [
+        "Local scan completed; Gemini verification skipped in offline/mock mode."
+    ]
+}

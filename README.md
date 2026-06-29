@@ -168,4 +168,5 @@ Open [http://localhost:8501](http://localhost:8501) in your browser.
 - Provide a Google Gemini API Key in the sidebar to run live, high-fidelity agentic workflows.
 - Leave the key blank to evaluate the system's robust mock-logic processing.
 #   C a r e e r P i l o t - A I  
+ #   c a r  
  

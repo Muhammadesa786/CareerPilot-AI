@@ -1,0 +1,10 @@
+{
+    "is_safe": true,
+    "clean_text": "Muhammad Esa\nMobile: [MASKED_PHONE_1] Email: [MASKED_EMAIL_1] Location: Sukkur\nPERSONAL INFORMATION\nFather's Name: Khuda Dino\nCNIC Number: [MASKED_PHONE_2]\nDate of Birth: February 20, 2001\nGender: Male\nMarital Status: Single\nReligion: Islam\nProvince: Sindh\nDistrict: Sukkur\nCity: Rohri\nEDUCATIONAL QUALIFICATIONS\nIntermediate (Commerce)\nInstitution: Sindh Board Of Technical Education Karachi\nGrade/Division: B+ | Percentage: 64%\nDuration: June 2017 - October 2019\nGraduation (B.Com)\nInstitution: Shah Abdul Latif University Khairpur Sindh Pakistan\nGrade/Division: Second Division | Percentage: 57%\nDuration: February 2019 - December 2021\nMatriculation (Science)\nInstitution: Board Of Intermediate And Secondary Education Sukkur\nGrade/Division: B+ | Percentage: 64%\nDuration: May 2014 - June 2017\nSKILLS\nEnglish Typing - Intermediate\nSwimming - Expert\nLANGUAGES\nSindhi - Expert\nEnglish - Intermediate\nUrdu - Expert\nCERTIFICATIONS\nDIT (Diploma in Information Technology)\n\nInstitute: Sindh Board of Technical Education Karachi\nDuration: February 2020 - May 2023\nSTS RESULTS\nMatriculation Certificate\nScore: 50/100\nExpiry Date: October 12, 2028\nEXPERIENCE\nComputer Operator\nDuration: 6 Months",
+    "pii_mapping": {
+        "[MASKED_EMAIL_1]": "esa2020shorthand@gmail.com",
+        "[MASKED_PHONE_1]": "03103482200",
+        "[MASKED_PHONE_2]": "4550233427925"
+    },
+    "security_warnings": []
+}

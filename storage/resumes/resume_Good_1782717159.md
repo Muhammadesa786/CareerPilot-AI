@@ -1,0 +1,1 @@
+Mock response: API client is not configured.
